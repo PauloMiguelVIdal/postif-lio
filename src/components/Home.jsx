@@ -2,74 +2,64 @@ import React from "react";
 import github from "../img/icons portifólio/github.png";
 import linkedin from "../img/icons portifólio/linkedin.png";
 import curriculo from "../img/icons portifólio/cv.png";
-// import code from "../icons/programacao.png";
-import fotoPerfil from "../img/foto de perfil.jpg";
-import capa from "../img/img sites/nova capa live.png";
+import fotoPerfil2 from "../img/fotoPerfil2.png";
 
 function Home() {
   return (
     <section
       id="home"
-      className="min-h-screen w-screen bg-black flex flex-col items-center"
+      className="min-h-screen w-screen bg-gradient-to-b from-[#350973] via-black to-[#0c0416] flex flex-col items-center justify-between py-8"
       aria-label="Seção inicial do portfólio"
     >
-      {/* Ícone de código */}
-      {/* <div className="absolute top-4 left-4">
-      <img src={capa} className="w-full h-auto" />
-                <img className="w-16" src={code} alt="Ícone de programação" />
-            </div> */}
-
-      {/* Menu de navegação */}
+      {/* Menu de navegação - TOPO */}
       <nav
-        className="hidden lg:flex barraMenu items-center justify-center space-x-8 py-4"
+        className="hidden lg:flex barraMenu items-center justify-center space-x-12 py-6"
         aria-label="Menu principal"
       >
-        {/* <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705]">
-                    <a href="#home">HOME</a>
-                </li> */}
-        <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705]">
-          <a href="#introducao">INTRODUÇÃO</a>
-        </li>
-        <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705]">
-          <a href="#tecnologia">TECNOLOGIAS</a>
-        </li>
-        <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705]">
-          <a href="#projetos">PORTFÓLIO</a>
-        </li>
+        <ul className="flex items-center space-x-12">
+          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+            <a href="#introducao">INTRODUÇÃO</a>
+          </li>
+          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+            <a href="#tecnologia">TECNOLOGIAS</a>
+          </li>
+          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+            <a href="#projetos">PORTFÓLIO</a>
+          </li>
+        </ul>
       </nav>
 
-      {/* Conteúdo principal */}
-      <div className="flex flex-col lg:flex-row justify-center items-center gap-8 mt-10 lg:mt-32 px-4 lg:px-16 text-white">
-        {/* Foto de perfil */}
-        <div className=" overflow-hidden rounded-full w-48 h-48 lg:w-64 lg:h-64 border-4 border-[#F28705]">
-          <img
-            className="w-full h-full object-cover"
-            src={fotoPerfil}
-            alt="Foto de Paulo Miguel"
-          />
+      {/* Conteúdo principal - CENTRO (expandido) */}
+      <div className="flex-1 flex flex-col lg:flex-row justify-center items-center gap-12 lg:gap-20 px-8 lg:px-20 text-white w-full max-w-7xl">
+        {/* Foto de perfil - MAIOR */}
+        <div className="relative shrink-0">
+          <div className="absolute -inset-6 rounded-full bg-[#F28705]/25 blur-3xl" />
+          <div className="relative overflow-hidden rounded-full w-64 h-64 lg:w-80 lg:h-80 border-4 border-[#F28705]/60">
+            <img
+              className="w-full h-full object-cover"
+              src={fotoPerfil2}
+              alt="Foto de Paulo Miguel"
+            />
+          </div>
         </div>
 
-        {/* Texto e redes */}
-        <div className="containerDireita flex flex-col items-center lg:items-start lg:ml-16 mt-8 lg:mt-0 text-center lg:text-left">
-          <h1 className="inter text-4xl lg:text-5xl text-white">Olá!</h1>
-          <div className="flex flex-col lg:flex-row items-center lg:items-start mt-4">
-            <h2 className="inter text-lg lg:text-xl text-white">Sou</h2>
-            <h2 className="inter text-3xl lg:text-5xl text-[#F28705] font-bold lg:pl-4">
-              Paulo Miguel
-            </h2>
-          </div>
-          <p className="containerCentral mt-4 inter text-white text-sm lg:text-base leading-relaxed">
-            Estudante de programação há cerca de 3 anos, com foco em <br />
-            desenvolvimento web usando Javascript e React. Estou buscando
-            <br />
+        {/* Texto e redes - MAIORES */}
+        <div className="flex flex-col items-center lg:items-start text-center lg:text-left max-w-2xl">
+          <span className="inter text-white/70 text-2xl lg:text-3xl">Olá! Sou</span>
+          <h1 className="inter text-4xl lg:text-6xl text-[#F28705] font-bold mt-2">
+            Paulo Miguel
+          </h1>
+
+          <p className="mt-6 inter text-white/85 text-base lg:text-xl leading-relaxed">
+            Estudante de programação há cerca de 3 anos, com foco em
+            desenvolvimento web usando JavaScript e React. Estou buscando
             minha primeira oportunidade na área para continuar aprendendo e
-            <br />
             contribuindo com minhas habilidades.
           </p>
 
-          {/* Ícones de redes sociais */}
+          {/* Ícones de redes sociais - MAIORES */}
           <div
-            className="containerIcons flex justify-center lg:justify-start space-x-4 mt-6 flex-wrap"
+            className="flex justify-center lg:justify-start space-x-4 mt-8 flex-wrap"
             aria-label="Links de contato"
           >
             <a
@@ -77,9 +67,9 @@ function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="containerP hover:bg-[#F28705] p-2 rounded-full inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
             >
-              <img className="w-8 lg:w-10" src={github} alt="GitHub" />
+              <img className="w-8 lg:w-9" src={github} alt="GitHub" />
             </a>
 
             <a
@@ -87,27 +77,29 @@ function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="containerP hover:bg-[#F28705] p-2 rounded-full inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
             >
-              <img className="w-8 lg:w-10" src={linkedin} alt="LinkedIn" />
+              <img className="w-8 lg:w-9" src={linkedin} alt="LinkedIn" />
             </a>
 
             <a
               href="/public/PauloMiguel_CV-LATEX.pdf"
               download
               aria-label="Currículo PDF"
-              className="containerP hover:bg-[#F28705] p-2 rounded-full inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
             >
-              <img className="w-8 lg:w-10" src={curriculo} alt="Currículo" />
+              <img className="w-8 lg:w-9" src={curriculo} alt="Currículo" />
             </a>
           </div>
         </div>
       </div>
 
-      {/* Título final */}
-      <h2 className="do-hyeon-regular text-2xl lg:text-4xl text-white mt-8 lg:mt-16 text-center">
-        DESENVOLVEDOR WEB
-      </h2>
+      {/* Badge Desenvolvedor Web - PARTE INFERIOR (MAIOR) */}
+      <div className="pb-6">
+        <span className="do-hyeon-regular inline-block px-8 py-3 rounded-full border-2 border-[#F28705]/40 text-[#F28705] text-base lg:text-xl tracking-wider uppercase">
+          Desenvolvedor Web
+        </span>
+      </div>
     </section>
   );
 }

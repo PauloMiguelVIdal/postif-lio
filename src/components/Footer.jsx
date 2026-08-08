@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <footer className="footer h-screen w-screen bg-gradient-to-b from-[#131B64] to-black flex flex-col items-center justify-center text-white">
+        <footer className="footer h-screen w-screen bg-gradient-to-b from-[#F28705] to-black flex flex-col items-center justify-center text-white">
             <p>
                 Conecte-se comigo no{' '}
                 <a
