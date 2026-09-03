@@ -17,14 +17,20 @@ function Home() {
         aria-label="Menu principal"
       >
         <ul className="flex items-center space-x-12">
-          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+          {/* <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
             <a href="#introducao">INTRODUÇÃO</a>
-          </li>
+          </li> */}
           <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
             <a href="#tecnologia">TECNOLOGIAS</a>
           </li>
           <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
-            <a href="#projetos">PORTFÓLIO</a>
+            <a href="#barbearia">BRAVE BOSS</a>
+          </li>
+          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+            <a href="#joguinho">BUSINESS GAME</a>
+          </li>
+          <li className="do-hyeon-regular text-white cursor-pointer hover:text-[#F28705] transition-colors text-lg lg:text-xl">
+            <a href="#projetos">OUTROS PROJETOS</a>
           </li>
         </ul>
       </nav>

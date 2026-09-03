@@ -5,17 +5,18 @@ import obank from "../img/img sites/obank.png";
 import climaOpen from "../img/img sites/climaOpen.png";
 import vaneStore from "../img/img sites/vaneStore.png";
 import businessGame from "../img/img sites/logo Joguinho.png";
+import Rocheli from '../img/img sites/Rocheli store.jpg'
 import { getTechIcon } from "../data/tecnologias";
 import CarrosselImagens from "./CarrosselImagens";
 
 const projetosDestaque = [
   {
     id: 7,
-    nome: "Rocheli",
-    imagens: [vaneStore],
+    nome: "Rocheli Store",
+    imagens: [Rocheli],
     tecnologias: ["React", "Bcrypt", "Node.js", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
-    github: "https://github.com/PauloMiguelVIdal/teste-tailwind-form",
-    deploy: "https://teste-tailwind-form-9t2a.vercel.app/",
+    github: "https://github.com/PauloMiguelVIdal/mernProject",
+    deploy: "https://mern-project-iota-three.vercel.app/",
     descCompleta:
       "Loja de roupas com autenticação completa: cadastro, login e gestão de produtos. Senhas são tratadas com Bcrypt antes de qualquer persistência. O back-end em Express separa rotas de produto e de usuário para manter responsabilidades isoladas.",
   },
@@ -66,28 +67,28 @@ const projetosPadrao = [
     imagem: vaneStore,
     imagens: [vaneStore],
     tecnologias: ["React", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
-    github: "https://github.com/PauloMiguelVIdal/teste-tailwind-form",
-    deploy: "https://teste-tailwind-form-9t2a.vercel.app/",
+    github: "https://github.com/PauloMiguelVIdal/lojaFake",
+    deploy: "https://loja-fake-git-main-paulomiguelvidals-projects.vercel.app/",
     desc: "Um site de loja fictícia, no qual consumi a API Fake Store para popular os produtos.",
     descCompleta:
       "Loja fictícia que consome a Fake Store API para popular catálogo, categorias e detalhes de produto. Usei React Router para navegação entre páginas de produto sem recarregar a aplicação, e Axios com tratamento de erro para lidar com falhas de rede da API externa.",
     situação: "completo",
     video: null,
   },
-  {
-    id: 5,
-    nome: "Obank",
-    imagem: obank,
-    imagens: [obank, vaneStore],
-    tecnologias: ["React", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
-    github: "https://github.com/PauloMiguelVIdal/teste-tailwind-form",
-    deploy: "https://teste-tailwind-form-9t2a.vercel.app/",
-    desc: "Um site institucional fictício de um banco.",
-    descCompleta:
-      "Site institucional fictício de um banco, com foco em transmitir confiança através do design: hierarquia visual clara, componentização de seções reutilizáveis e navegação simples entre as páginas institucionais.",
-    situação: "completo",
-    video: null,
-  },
+  // {
+  //   id: 5,
+  //   nome: "Obank",
+  //   imagem: obank,
+  //   imagens: [obank, vaneStore],
+  //   tecnologias: ["React", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
+  //   github: "https://github.com/PauloMiguelVIdal/teste-tailwind-form",
+  //   deploy: "https://teste-tailwind-form-9t2a.vercel.app/",
+  //   desc: "Um site institucional fictício de um banco.",
+  //   descCompleta:
+  //     "Site institucional fictício de um banco, com foco em transmitir confiança através do design: hierarquia visual clara, componentização de seções reutilizáveis e navegação simples entre as páginas institucionais.",
+  //   situação: "completo",
+  //   video: null,
+  // },
 ];
 
 // Renderiza tecnologias como ícones (ou texto puro, se não houver ícone cadastrado)
@@ -123,9 +124,9 @@ const Projetos = () => {
   const [videoAberto, setVideoAberto] = useState(null);
   const [cardExpandido, setCardExpandido] = useState(null);
 
-  const toggleExpandir = (id) => {
-    setCardExpandido((atual) => (atual === id ? null : id));
-  };
+  // const toggleExpandir = (id) => {
+  //   setCardExpandido((atual) => (atual === id ? null : id));
+  // };
 
   return (
     <div
@@ -133,24 +134,24 @@ const Projetos = () => {
       className="projetos-container bg-gradient-to-b from-[#6411D9] to-[#0c0416] w-full p-6 flex flex-col items-center"
     >
       <div className="max-w-7xl w-full">
-        <h1 className="text-white text-3xl mb-6 font-bold do-hyeon-regular text-center">
+        {/* <h1 className="text-white text-3xl mb-6 font-bold inter text-center">
           Meus projetos
         </h1>
         <p className="text-white text-center mb-12">
           Todos os meus projetos foram criados através de uma necessidade real ou de sites que
           achei interessante criar, buscando fidelizar o máximo possível das minhas ideias.
-        </p>
+        </p> */}
 
         {/* ============================== */}
         {/* NÍVEL 2 — Projetos com profundidade técnica (Rocheli + Clima Open) */}
         {/* ============================== */}
         <div className="mb-6">
-          <span className="text-[#F28705] text-xs font-bold uppercase tracking-widest">
-            Full-stack
-          </span>
-          <h2 className="text-white text-2xl font-bold do-hyeon-regular">
+          <h2 className="text-white text-xl font-bold inter">
             Projetos com mais profundidade
           </h2>
+          <span className="text-[#F28705] text-3xl font-bold uppercase tracking-widest inter">
+            Full-stack
+          </span>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-16">
@@ -160,11 +161,11 @@ const Projetos = () => {
               className="bg-gradient-to-br from-[#6411D9] to-[#2B0F56] rounded-3xl p-6 md:p-8 flex flex-col gap-4 border border-white/10 shadow-2xl shadow-purple-900/50"
             >
               <div className="flex justify-between items-center">
-                <h3 className="text-white text-2xl md:text-3xl font-bold">
+                <h3 className="text-white text-2xl md:text-3xl font-bold inter">
                   {projeto.nome}
                 </h3>
                 <div className="flex items-center gap-2 bg-black/40 px-3 py-1 rounded-full border border-white/10">
-                  <span className="text-white/70 text-xs font-bold tracking-widest uppercase">
+                  <span className="text-white/70 text-xs font-bold tracking-widest uppercase inter">
                     Full-stack
                   </span>
                 </div>
@@ -177,7 +178,7 @@ const Projetos = () => {
 
               {/* Texto explicativo */}
               <div className="bg-black/20 backdrop-blur-sm rounded-xl p-4 border border-white/5">
-                <p className="text-white/85 text-sm md:text-base leading-relaxed">
+                <p className="text-white/85 text-sm md:text-base leading-relaxed inter">
                   {projeto.descCompleta}
                 </p>
               </div>
@@ -216,10 +217,10 @@ const Projetos = () => {
         {/* NÍVEL 3 — Grid padrão (demais projetos) */}
         {/* ============================== */}
         <div className="mb-6">
-          <span className="text-[#F28705] text-xs font-bold uppercase tracking-widest">
+          <span className="text-[#F28705] text-xl font-bold uppercase tracking-widest inter">
             Outros projetos
           </span>
-          <h2 className="text-white text-2xl font-bold do-hyeon-regular">
+          <h2 className="text-white text-3xl font-bold inter">
             Front-end e experimentos
           </h2>
         </div>
@@ -231,8 +232,8 @@ const Projetos = () => {
             return (
               <div
                 key={projeto.id}
-                onClick={() => toggleExpandir(projeto.id)}
-                className={`bg-[radial-gradient(circle_at_top_left,_#6411D9,_#350973,_#000000)] rounded-lg shadow-lg flex flex-col items-center p-4 cursor-pointer transition-all duration-300 ${
+                // onClick={() => toggleExpandir(projeto.id)}
+                className={`bg-[radial-gradient(circle_at_top_left,_#6411D9,_#350973,_#000000)] rounded-lg shadow-lg flex flex-col items-center p-4 transition-all duration-300 ${
                   expandido ? "sm:col-span-2 lg:col-span-2" : ""
                 }`}
               >
@@ -264,13 +265,13 @@ const Projetos = () => {
                 <div className="flex flex-col justify-between flex-grow w-full">
                   <div className="flex items-center justify-between mb-2">
                     <h3 className="text-white text-xl font-semibold">{projeto.nome}</h3>
-                    <span
+                    {/* <span
                       className={`text-[#F28705] text-sm transition-transform duration-300 ${
                         expandido ? "rotate-180" : ""
                       }`}
                     >
                       ▾
-                    </span>
+                    </span> */}
                   </div>
 
                   <p className="text-white text-sm mb-4">{projeto.desc}</p>
@@ -335,7 +336,7 @@ const Projetos = () => {
       </div>
 
       {/* Modal de vídeo — usado só pelo grid padrão */}
-      {videoAberto && (
+      {/* {videoAberto && (
         <div
           className="fixed inset-0 bg-black/80 flex items-center justify-center z-50 p-4"
           onClick={() => setVideoAberto(null)}
@@ -363,7 +364,7 @@ const Projetos = () => {
             </div>
           </div>
         </div>
-      )}
+      )} */}
     </div>
   );
 };
@@ -484,7 +485,7 @@ export default Projetos;
 //       className="projetos-container bg-gradient-to-b from-[#350973] to-[#0c0416] min-h-screen w-full p-6 flex items-center justify-center"
 //     >
 //       <div className="max-w-7xl w-full">
-//         <h1 className="text-white text-3xl mb-6 font-bold do-hyeon-regular text-center">
+//         <h1 className="text-white text-3xl mb-6 font-bold inter text-center">
 //           Meus projetos
 //         </h1>
 //         <p className="text-white text-center mb-8">
