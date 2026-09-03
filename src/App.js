@@ -5,12 +5,12 @@ import Introducao from './components/Introducao.jsx';
 import Projetos from './components/Projetos.jsx';
 import Tecnologia from './components/tecnologia.jsx';
 
-import OutrosModos from './components/OutrosModos.jsx';
+// import OutrosModos from './components/OutrosModos.jsx';
 import DraftModeArquitetura from './components/DraftModeArquitetura.jsx';
-import BusinessGameHero from './components/BusinessGameHero.jsx';
-import mapaJoguinho from './img/joguinhoDeLojaFinal.png'
+// import BusinessGameHero from './components/BusinessGameHero.jsx';
+// import mapaJoguinho from './img/joguinhoDeLojaFinal.png'
 import BraveBossShowcase from './components/BarberCallendar.jsx'
-import BusinessGameSection from './components/BusinessGameSection.jsx';
+// import BusinessGameSection from './components/BusinessGameSection.jsx';
 // Importando as imagens (Certifique-se que os caminhos estão corretos)
 import card1 from './img/cards/Screenshot 2026-08-03 200240.png'
 import img1 from './img/imgDraftMode/img1.png'
