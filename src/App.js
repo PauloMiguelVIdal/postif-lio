@@ -4,7 +4,7 @@ import Home from './components/Home.jsx';
 import Introducao from './components/Introducao.jsx';
 import Projetos from './components/Projetos.jsx';
 import Tecnologia from './components/tecnologia.jsx';
-import Arquiteturas from './components/Arquiteturas.jsx';
+
 import OutrosModos from './components/OutrosModos.jsx';
 import DraftModeArquitetura from './components/DraftModeArquitetura.jsx';
 import BusinessGameHero from './components/BusinessGameHero.jsx';
