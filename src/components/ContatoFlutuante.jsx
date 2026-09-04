@@ -21,7 +21,7 @@ function ContatoFlutuante() {
       "
       aria-label="Entre em contato comigo pelo LinkedIn"
     >
-      <img className="w-[22px]" src={linkedin} size={22} />
+      <img className="w-[22px]" src={linkedin} size={22} alt="linkedin"/>
       <span className="hidden sm:inline-block max-w-0 group-hover:max-w-xs overflow-hidden whitespace-nowrap transition-all duration-300">
         Fale comigo
       </span>

@@ -23,17 +23,17 @@ function DraftModeArquitetura({
 }) {
 
   // Gera 20 posições de cartas espalhadas e com rotações variadas para o fundo
-  const cartasFundo = Array.from({ length: 20 }).map((_, i) => {
-    const cartaImg = cartas[i % cartas.length]; // Cicla pelas cartas passadas
-    return {
-      id: i,
-      src: cartaImg,
-      left: `${Math.floor(Math.random() * 90 + 5)}%`,
-      top: `${Math.floor(Math.random() * 90 + 5)}%`,
-      rotate: `${Math.floor(Math.random() * 60 - 30)}deg`,
-      opacity: Math.random() * 0.15 + 0.05, 
-    };
-  });
+  // const cartasFundo = Array.from({ length: 20 }).map((_, i) => {
+  //   const cartaImg = cartas[i % cartas.length]; // Cicla pelas cartas passadas
+  //   return {
+  //     id: i,
+  //     src: cartaImg,
+  //     left: `${Math.floor(Math.random() * 90 + 5)}%`,
+  //     top: `${Math.floor(Math.random() * 90 + 5)}%`,
+  //     rotate: `${Math.floor(Math.random() * 60 - 30)}deg`,
+  //     opacity: Math.random() * 0.15 + 0.05, 
+  //   };
+  // });
 
   // Função para colorir palavras-chave no texto
   const renderizarTextoComDestaques = (texto) => {
