@@ -17,8 +17,8 @@ function DraftModeArquitetura({
   descricao = "O Modo Draft traz uma dinâmica de seleção rápida, tática e focada na capacidade de adaptação imediata do jogador. Em vez de depender do acúmulo gradual de cartas, aqui você é desafiado a tomar decisões estratégicas a cada rodada, escolhendo entre edifícios sorteados para montar o melhor arranjo operacional possível. Essa mecânica exige leitura constante do cenário e planejamento de curto prazo, transformando cada turno em um dilema entre garantir faturamento imediato ou construir bases sólidas para os próximos ciclos.",
   imagensCarrossel = [],
   tecnologias = [],
-  github = "#",
-  deploy = "#",
+  github = "https://github.com/PauloMiguelVIdal/joguinho-de-lojas",
+  deploy = "https://joguinho-de-lojas.vercel.app/",
   cartas = []
 }) {
 

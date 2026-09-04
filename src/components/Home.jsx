@@ -89,7 +89,7 @@ function Home() {
             </a>
 
             <a
-              href="/public/PauloMiguel_CV-LATEX.pdf"
+              href="/public/curriculo Paulo Miguel Programador.pdf"
               download
               aria-label="Currículo PDF"
               className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"

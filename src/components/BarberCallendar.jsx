@@ -164,7 +164,7 @@ function BraveBossShowcase() {
           {/* Links */}
           <div className="flex gap-8">
             <a
-              href="#"
+              href="https://github.com/PauloMiguelVIdal/barberCallendar"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white font-semibold hover:text-[#F28705] transition-colors"
@@ -174,7 +174,7 @@ function BraveBossShowcase() {
             </a>
 
             <a
-              href="#"
+              href="https://deployagendamento.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white font-semibold hover:text-[#F28705] transition-colors"
