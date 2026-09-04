@@ -1,10 +1,10 @@
 import React, { useState } from "react";
-import belmacio from "../img/img sites/logo barbearia.png";
+// import belmacio from "../img/img sites/logo barbearia.png";
 import sitePersonal from "../img/img sites/gustavo capa.png";
-import obank from "../img/img sites/obank.png";
+// import obank from "../img/img sites/obank.png";
 import climaOpen from "../img/img sites/climaOpen.png";
 import vaneStore from "../img/img sites/vaneStore.png";
-import businessGame from "../img/img sites/logo Joguinho.png";
+// import businessGame from "../img/img sites/logo Joguinho.png";
 import Rocheli from '../img/img sites/Rocheli store.jpg'
 import { getTechIcon } from "../data/tecnologias";
 import CarrosselImagens from "./CarrosselImagens";
@@ -121,8 +121,8 @@ const TecChips = ({ tecnologias, corFundo }) => (
 );
 
 const Projetos = () => {
-  const [videoAberto, setVideoAberto] = useState(null);
-  const [cardExpandido, setCardExpandido] = useState(null);
+  const [ setVideoAberto] = useState(null);
+  const [cardExpandido] = useState(null);
 
   // const toggleExpandir = (id) => {
   //   setCardExpandido((atual) => (atual === id ? null : id));

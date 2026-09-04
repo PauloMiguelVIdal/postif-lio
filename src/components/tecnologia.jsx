@@ -1,18 +1,18 @@
-import React from "react";
-import html from "../img/icons portifólio/html.png"; // Replace with the actual path to your image
-import css from "../img/icons portifólio/css.png"; // Replace with the actual path to your image
-import js from "../img/icons portifólio/javascript.png"; // Replace with the actual path to your image
-import react from "../img/icons portifólio/react.png"; // Replace with the actual path to your image
-import node from "../img/icons portifólio/Node.png"; // Replace with the actual path to your image
-import mongodb from "../img/icons portifólio/MongoDB.png"; // Replace with the actual path to your image
-import tailwind from "../img/icons portifólio/tailwindCss.png"; // Replace with the actual path to your image
-import bootstrap from "../img/icons portifólio/bootstrap.png"; // Replace with the actual path to your image
-import figma from "../img/icons portifólio/figma.png"; // Replace with the actual path to your image
-import materiaUI from "../img/icons portifólio/MaterialUI.png"; // Replace with the actual path to your image
-import typescript from '../img/icons portifólio/typescriptLogo.png'
-import nextjs from '../img/icons portifólio/nextLogo.png'
-import postgres from '../img/icons portifólio/postgress.png'
-import prisma from '../img/icons portifólio/prismaLogo.png'
+// import React from "react";
+// import html from "../img/icons portifólio/html.png"; // Replace with the actual path to your image
+// import css from "../img/icons portifólio/css.png"; // Replace with the actual path to your image
+// import js from "../img/icons portifólio/javascript.png"; // Replace with the actual path to your image
+// import react from "../img/icons portifólio/react.png"; // Replace with the actual path to your image
+// import node from "../img/icons portifólio/Node.png"; // Replace with the actual path to your image
+// import mongodb from "../img/icons portifólio/MongoDB.png"; // Replace with the actual path to your image
+// import tailwind from "../img/icons portifólio/tailwindCss.png"; // Replace with the actual path to your image
+// import bootstrap from "../img/icons portifólio/bootstrap.png"; // Replace with the actual path to your image
+// import figma from "../img/icons portifólio/figma.png"; // Replace with the actual path to your image
+// import materiaUI from "../img/icons portifólio/MaterialUI.png"; // Replace with the actual path to your image
+// import typescript from '../img/icons portifólio/typescriptLogo.png'
+// import nextjs from '../img/icons portifólio/nextLogo.png'
+// import postgres from '../img/icons portifólio/postgress.png'
+// import prisma from '../img/icons portifólio/prismaLogo.png'
 import { tecnologias } from "../data/tecnologias";
 
 import { useState } from "react";
@@ -38,7 +38,7 @@ import { useState } from "react";
 
 
 function Tecnologia() {
-  const [selectedTecnologia, setSelectedTecnologia] = useState(null);
+  const [ setSelectedTecnologia] = useState(null);
 
   const handleTecnologiaClick = (tecnologia) => {
     setSelectedTecnologia(tecnologia);
