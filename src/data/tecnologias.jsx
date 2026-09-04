@@ -16,7 +16,7 @@ import reactFlow from '../img/icons portifólio/reactFlow.png'
 import zustand from '../img/icons portifólio/zustandIcon.png'
 import treeJs from '../img/icons portifólio/Three.js icon.png'
 import supabase from '../img/icons portifólio/supabase.png'
-import { useState } from "react";
+// import { useState } from "react";
 
 export const tecnologias = [
   { id: 1, name: "HTML", icon: html, desc: "Linguagem de marcação para estruturar páginas web.", mySkill: "É uma linguagem que domino bem.", myProjects: "Eu utilizei essa tecnologia nos seguintes projetos: Joguinho de loja, Portfólio pessoal, e Sistema de cadastro." },
