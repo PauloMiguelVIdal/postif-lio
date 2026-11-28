@@ -1,7 +1,6 @@
 import React from "react";
-import github from "../img/icons portifólio/github.png";
-import linkedin from "../img/icons portifólio/linkedin.png";
-import curriculo from "../img/icons portifólio/cv.png";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { HiDocumentText } from "react-icons/hi2";
 import fotoPerfil2 from "../img/fotoPerfil2.png";
 
 function Home() {
@@ -57,15 +56,15 @@ function Home() {
           </h1>
 
           <p className="mt-6 inter text-white/85 text-base lg:text-xl leading-relaxed">
-            Estudante de programação há cerca de 3 anos, com foco em
-            desenvolvimento web usando JavaScript e React. Estou buscando
-            minha primeira oportunidade na área para continuar aprendendo e
-            contribuindo com minhas habilidades.
+                Desenvolvedor Full-Stack com foco em React, Next.js, TypeScript e Node.js.
+                        Construo aplicações web completas — da interface e gerenciamento de estado
+                        à arquitetura de APIs REST e integração com bancos de dados — com foco em
+                        código limpo, modular e escalável.
           </p>
 
           {/* Ícones de redes sociais - MAIORES */}
           <div
-            className="flex justify-center lg:justify-start space-x-4 mt-8 flex-wrap"
+            className="flex justify-center lg:justify-start items-center gap-4 mt-8 flex-wrap"
             aria-label="Links de contato"
           >
             <a
@@ -73,9 +72,9 @@ function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] text-white transition-colors p-2.5 rounded-xl inline-flex items-center justify-center"
             >
-              <img className="w-8 lg:w-9" src={github} alt="GitHub" />
+              <FaGithub className="w-8 h-8 lg:w-9 lg:h-9 text-white" />
             </a>
 
             <a
@@ -83,18 +82,21 @@ function Home() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] text-white transition-colors p-2.5 rounded-xl inline-flex items-center justify-center"
             >
-              <img className="w-8 lg:w-9" src={linkedin} alt="LinkedIn" />
+              <FaLinkedin className="w-8 h-8 lg:w-9 lg:h-9 text-white" />
             </a>
 
             <a
               href={`${process.env.PUBLIC_URL}/curriculo.pdf`}
               download="curriculo.pdf"
               aria-label="Currículo PDF"
-              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
+              className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] text-white transition-colors px-4 py-2.5 rounded-xl inline-flex items-center gap-2.5"
             >
-              <img className="w-8 lg:w-9" src={curriculo} alt="Currículo" />
+              <HiDocumentText className="w-8 h-8 lg:w-9 lg:h-9 text-white" />
+              {/* <span className="inter font-medium text-base lg:text-lg text-white">
+                Currículo
+              </span> */}
             </a>
           </div>
         </div>
