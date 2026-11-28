@@ -1,9 +1,9 @@
-import React, { useState } from "react";
+import React from "react";
 // import belmacio from "../img/img sites/logo barbearia.png";
-import sitePersonal from "../img/img sites/gustavo capa.png";
+// import sitePersonal from "../img/img sites/gustavo capa.png";
 // import obank from "../img/img sites/obank.png";
 import climaOpen from "../img/img sites/climaOpen.png";
-import vaneStore from "../img/img sites/vaneStore.png";
+// import vaneStore from "../img/img sites/vaneStore.png";
 // import businessGame from "../img/img sites/logo Joguinho.png";
 import Rocheli from "../img/img sites/Rocheli store.jpg";
 import { getTechIcon } from "../data/tecnologias";
@@ -32,36 +32,36 @@ const projetosDestaque = [
   },
 ];
 
-const projetosPadrao = [
-  {
-    id: 2,
-    nome: "Personal Gustavo",
-    imagem: sitePersonal,
-    imagens: [sitePersonal],
-    tecnologias: ["React", "CSS", "JavaScript"],
-    github: "https://github.com/PauloMiguelVIdal/personalGustavo",
-    deploy: "https://personal-gustavo-three.vercel.app/",
-    desc: "Um projeto real de site para um personal trainer, com informações geração de ofertas e direcionamento para WhatsApp.",
-    descCompleta:
-      "Projeto real, feito para um cliente personal trainer. O foco foi conversão: apresentar os serviços de forma clara e levar o visitante direto para o WhatsApp com o mínimo de atrito possível, incluindo geração dinâmica de ofertas para aumentar a taxa de contato.",
-    situação: "completo",
-    video: null,
-  },
-  {
-    id: 3,
-    nome: "Vane Store",
-    imagem: vaneStore,
-    imagens: [vaneStore],
-    tecnologias: ["React", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
-    github: "https://github.com/PauloMiguelVIdal/lojaFake",
-    deploy: "https://loja-fake-git-main-paulomiguelvidals-projects.vercel.app/",
-    desc: "Um site de loja fictícia, no qual consumi a API Fake Store para popular os produtos.",
-    descCompleta:
-      "Loja fictícia que consome a Fake Store API para popular catálogo, categorias e detalhes de produto. Usei React Router para navegação entre páginas de produto sem recarregar a aplicação, e Axios com tratamento de erro para lidar com falhas de rede da API externa.",
-    situação: "completo",
-    video: null,
-  },
-];
+// const projetosPadrao = [
+//   {
+//     id: 2,
+//     nome: "Personal Gustavo",
+//     imagem: sitePersonal,
+//     imagens: [sitePersonal],
+//     tecnologias: ["React", "CSS", "JavaScript"],
+//     github: "https://github.com/PauloMiguelVIdal/personalGustavo",
+//     deploy: "https://personal-gustavo-three.vercel.app/",
+//     desc: "Um projeto real de site para um personal trainer, com informações geração de ofertas e direcionamento para WhatsApp.",
+//     descCompleta:
+//       "Projeto real, feito para um cliente personal trainer. O foco foi conversão: apresentar os serviços de forma clara e levar o visitante direto para o WhatsApp com o mínimo de atrito possível, incluindo geração dinâmica de ofertas para aumentar a taxa de contato.",
+//     situação: "completo",
+//     video: null,
+//   },
+//   {
+//     id: 3,
+//     nome: "Vane Store",
+//     imagem: vaneStore,
+//     imagens: [vaneStore],
+//     tecnologias: ["React", "TailwindCSS", "JavaScript", "Material UI", "Axios", "React Router", "API"],
+//     github: "https://github.com/PauloMiguelVIdal/lojaFake",
+//     deploy: "https://loja-fake-git-main-paulomiguelvidals-projects.vercel.app/",
+//     desc: "Um site de loja fictícia, no qual consumi a API Fake Store para popular os produtos.",
+//     descCompleta:
+//       "Loja fictícia que consome a Fake Store API para popular catálogo, categorias e detalhes de produto. Usei React Router para navegação entre páginas de produto sem recarregar a aplicação, e Axios com tratamento de erro para lidar com falhas de rede da API externa.",
+//     situação: "completo",
+//     video: null,
+//   },
+// ];
 
 // Renderiza tecnologias como ícones React (ou badge de texto quando não há ícone cadastrado)
 const TecChips = ({ tecnologias, corFundo }) => (
@@ -99,8 +99,8 @@ const TecChips = ({ tecnologias, corFundo }) => (
 );
 
 const Projetos = () => {
-  const [, setVideoAberto] = useState(null);
-  const [cardExpandido] = useState(null);
+  // const [, setVideoAberto] = useState(null);
+  // const [cardExpandido] = useState(null);
 
   return (
     <div

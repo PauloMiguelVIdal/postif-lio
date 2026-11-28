@@ -94,36 +94,36 @@ export const tecnologias = [
 
 // // Aliases: variações de grafia que você usa nos projetos e que devem
 // // apontar para o mesmo ícone. Adicione novas variações aqui conforme surgirem.
-const aliases = {
-  "nodejs": "node.js",
-  "node": "node.js",
-  "chartjs": "chart.js",
-  "chart js": "chart.js",
-  "tailwind": "tailwindcss",
-  "materialui": "material ui",
-  "reactrouter": "react router",
-  "postgresql": "postgresql",
-  "postgres": "postgresql",
-  "reactflow": "react flow",
-  "zf": "zustand",
-  "sb": "supabase",
-};
+// const aliases = {
+//   "nodejs": "node.js",
+//   "node": "node.js",
+//   "chartjs": "chart.js",
+//   "chart js": "chart.js",
+//   "tailwind": "tailwindcss",
+//   "materialui": "material ui",
+//   "reactrouter": "react router",
+//   "postgresql": "postgresql",
+//   "postgres": "postgresql",
+//   "reactflow": "react flow",
+//   "zf": "zustand",
+//   "sb": "supabase",
+// };
 
 // Remove espaços extras, acentos e caixa — para comparar nomes de forma tolerante
-function normalize(name) {
-  const clean = name
-    .trim()
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, ""); // remove acentos
-  return aliases[clean] || clean;
-}
+// function normalize(name) {
+//   const clean = name
+//     .trim()
+//     .toLowerCase()
+//     .normalize("NFD")
+//     .replace(/[\u0300-\u036f]/g, ""); // remove acentos
+//   return aliases[clean] || clean;
+// }
 
 // Mapa normalizado nome -> ícone
-const normalizedIconMap = tecnologias.reduce((acc, t) => {
-  acc[normalize(t.name)] = { icon: t.name, displayName: t.name };
-  return acc;
-}, {});
+// const normalizedIconMap = tecnologias.reduce((acc, t) => {
+//   acc[normalize(t.name)] = { icon: t.name, displayName: t.name };
+//   return acc;
+// }, {});
 
 // /**
 //  * Busca o ícone de uma tecnologia pelo nome, tolerando variações de grafia.

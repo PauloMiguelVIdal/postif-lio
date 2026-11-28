@@ -27,10 +27,6 @@ import { useEffect, useRef } from 'react';
 
 gsap.registerPlugin(ScrollTrigger, useGSAP)
 
-
-
-
-
 function App() {
 
   // Array com 6 imagens para o fundo do BusinessGameHero (evitando repetir o mesmo card)
