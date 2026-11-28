@@ -15,7 +15,6 @@
 // import prisma from '../img/icons portifólio/prismaLogo.png'
 import { tecnologias } from "../data/tecnologias";
 
-import { useState } from "react";
 
 // const tecnologias = [
 //   { id: 1, name: "HTML", icon: html, desc: "Linguagem de marcação para estruturar páginas web.", mySkill: "É uma linguagem que domino bem.", myProjects: "Eu utilizei essa tecnologia nos seguintes projetos: Joguinho de loja, Portfólio pessoal, e Sistema de cadastro." },
@@ -38,28 +37,28 @@ import { useState } from "react";
 
 
 function Tecnologia() {
-  const [ setSelectedTecnologia] = useState(null);
-
-  const handleTecnologiaClick = (tecnologia) => {
-    setSelectedTecnologia(tecnologia);
-  };
 
   return (
     <div id="tecnologia" className="w-full max-content flex flex-col items-center justify-center bg-[#0c0416] py-10 px-4">
-      <h1 className="text-white text-3xl mb-6 font-bold do-hyeon-regular text-center">TECNOLOGIAS</h1>
+      {/* <h1 className="text-white text-3xl mb-6 font-bold do-hyeon-regular text-center">TECNOLOGIAS</h1> */}
 
       <div className="w-full overflow-hidden py-4 carousel-wrapper">
         <div className="flex animate-carousel whitespace-nowrap gap-12">
-          {[...tecnologias, ...tecnologias].map((tecnologia, index) => (
-            <div
-              key={index}
-              className="flex flex-col items-center justify-center min-w-[120px] hover:scale-110 transition-transform cursor-pointer"
-              onClick={() => handleTecnologiaClick(tecnologia)}
-            >
-              <img src={tecnologia.icon} alt={tecnologia.name} className="w-[80px] h-[80px] mb-2" />
-              <span className="text-white text-base font-medium text-center">{tecnologia.name}</span>
-            </div>
-          ))}
+          {[...tecnologias, ...tecnologias].map((tech, index) => {
+            const IconComponent = tech.Icon;
+
+            return (
+              <div
+                key={`${tech.id}-${index}`}
+                className="flex flex-col items-center justify-center min-w-[132px] p-4 rounded-2xl bg-background text-text-primary border-primary/20 shrink-0"
+              >
+                <IconComponent className="w-10 h-10 mb-2.5 text-[#6411D9]" />
+                <span className="text-sm font-medium text-center text-[#6411D9]">
+                  {tech.name}
+                </span>
+              </div>
+            );
+          })}
         </div>
       </div>
     </div>

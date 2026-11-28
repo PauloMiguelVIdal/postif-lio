@@ -41,7 +41,7 @@ const telas = [
 ];
 
 const tecnologias = [
-  'Next.js',
+  "Next.js",
   "React",
   "TailwindCSS",
   "JavaScript",
@@ -57,8 +57,7 @@ function BraveBossShowcase() {
         {/* Cabeçalho */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-4">
           <div>
-            <span className="text-[#F28705] text-xs font-bold uppercase tracking-widest inter
-">
+            <span className="text-[#F28705] text-xs font-bold uppercase tracking-widest inter">
               Cliente real
             </span>
 
@@ -84,16 +83,6 @@ function BraveBossShowcase() {
                 Painéis
               </span>
             </div>
-
-            {/* <div className="text-center">
-              <span className="block text-white text-xl font-bold">
-                PIX
-              </span>
-
-              <span className="text-white/50 text-[11px] uppercase tracking-wide">
-                Pagamento
-              </span>
-            </div> */}
 
             <div className="text-center">
               <span className="block text-white text-xl font-bold">
@@ -134,15 +123,15 @@ function BraveBossShowcase() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 mt-14 bg-black/20 border border-white/10 rounded-2xl p-5">
 
           {/* Tecnologias */}
-          <div className="flex flex-wrap items-center gap-3 ">
+          <div className="flex flex-wrap items-center gap-3">
             {tecnologias.map((tec) => {
-              const match = getTechIcon(tec);
+              const IconComponent = getTechIcon(tec);
 
-              if (!match) {
+              if (!IconComponent) {
                 return (
                   <span
                     key={tec}
-                    className="text-white/70 text-xs "
+                    className="text-white/70 text-xs px-2.5 py-1 rounded-full bg-white/5 border border-white/10"
                   >
                     {tec}
                   </span>
@@ -150,13 +139,13 @@ function BraveBossShowcase() {
               }
 
               return (
-                <img
+                <span
                   key={tec}
-                  src={match.icon}
-                  alt={match.displayName}
-                  title={match.displayName}
-                  className="w-8 h-8 rounded-full p-1 hover:scale-110 transition-transform bg-[#6411D9]"
-                />
+                  title={tec}
+                  className="w-8 h-8 rounded-full p-1.5 hover:scale-110 transition-transform bg-[#6411D9] text-white flex items-center justify-center"
+                >
+                  <IconComponent className="w-full h-full" />
+                </span>
               );
             })}
           </div>

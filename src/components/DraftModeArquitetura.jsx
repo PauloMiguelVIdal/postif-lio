@@ -137,24 +137,29 @@ function DraftModeArquitetura({
           {/* Ícones de tecnologias + Links */}
           <div className="flex flex-col sm:flex-row gap-3">
             {/* Tecnologias */}
-            <div className="flex-1 flex bg-gradient-to-r from-[#6411D9] to-[#2B0F56] flex-wrap items-center gap-3 bg-black/30 backdrop-blur-sm rounded-xl p-3 border border-white/10">
+<div className="flex-1 flex bg-gradient-to-r from-[#6411D9] to-[#2B0F56] flex-wrap items-center gap-3 bg-black/30 backdrop-blur-sm rounded-xl p-3 border border-white/10">
               {tecnologias.length > 0 ? (
                 tecnologias.map((tec) => {
-                  const match = getTechIcon(tec);
-                  return match ? (
-                    <img
-                      key={tec}
-                      src={match.icon}
-                      alt={match.displayName}
-                      title={match.displayName}
-                      className="w-8 h-8 md:w-9 md:h-9 bg-[#6411D9] rounded-full p-1.5 hover:scale-110 transition-transform shadow-lg"
-                    />
-                  ) : (
+                  const IconComponent = getTechIcon(tec);
+
+                  if (!IconComponent) {
+                    return (
+                      <span
+                        key={tec}
+                        className="text-white/70 text-xs bg-white/10 px-3 py-1 rounded-full border border-white/10"
+                      >
+                        {tec}
+                      </span>
+                    );
+                  }
+
+                  return (
                     <span
                       key={tec}
-                      className="text-white/70 text-xs bg-white/10 px-3 py-1 rounded-full border border-white/10"
+                      title={tec}
+                      className="w-8 h-8 md:w-9 md:h-9 bg-[#6411D9] rounded-full p-1.5 hover:scale-110 transition-transform shadow-lg text-white flex items-center justify-center"
                     >
-                      {tec}
+                      <IconComponent className="w-full h-full" />
                     </span>
                   );
                 })
