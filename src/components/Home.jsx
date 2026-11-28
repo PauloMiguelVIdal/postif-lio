@@ -89,8 +89,8 @@ function Home() {
             </a>
 
             <a
-              href="/public/modelo_curriculo programação.pdf"
-              download
+              href={`${process.env.PUBLIC_URL}/curriculo.pdf`}
+              download="curriculo.pdf"
               aria-label="Currículo PDF"
               className="containerP bg-white/5 hover:bg-[#F28705] border border-white/10 hover:border-[#F28705] transition-colors p-2.5 rounded-xl inline-block"
             >
